@@ -1,5 +1,7 @@
 # julia-start
 
+![GitHub License](https://img.shields.io/github/license/kreier/julia-start)
+
 First steps in Julia
 
 ## Get a graph
